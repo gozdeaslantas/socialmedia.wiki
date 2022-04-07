@@ -3,3 +3,4 @@
 * Welcome to the socialmedia wiki!
 * This is another note
 * _This is another note 2_
+* New edit
